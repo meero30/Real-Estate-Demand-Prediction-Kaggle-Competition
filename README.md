@@ -19,7 +19,7 @@ The dataset was sourced from a now close Kaggle Competition containing a rich bu
 
 4. **Direct Multi-Step Forecasting Strategy**
    * Avoided the compounding errors of traditional recursive forecasting.
-   * Engineered shifted target variables (`shift(-h)`) to train **12 independent XGBoost models**, each acting as a dedicated "sniper" to predict a specific future horizon (Months 1 through 12).
+   * Engineered shifted target variables (`shift(-h)`) to train **12 independent XGBoost models**, each acting as a dedicated model to predict a specific future horizon (Months 1 through 12).
    * Implemented a two-stage training pipeline: 
      * **Stage 1 (Evaluation):** Time-based train/test split with early stopping to find the optimal number of trees and prevent overfitting.
      * **Stage 2 (Production):** Refitting on 100% of the historical data using the tuned parameters to forecast the actual unknown future.
