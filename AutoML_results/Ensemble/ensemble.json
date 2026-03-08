@@ -1,0 +1,44 @@
+{
+    "name": "Ensemble",
+    "ml_task": "regression",
+    "optimize_metric": "rmse",
+    "selected_models": [
+        {
+            "model": "20_LightGBM",
+            "repeat": 1.0
+        },
+        {
+            "model": "56_NeuralNetwork",
+            "repeat": 1.0
+        },
+        {
+            "model": "58_CatBoost",
+            "repeat": 9.0
+        },
+        {
+            "model": "61_Xgboost",
+            "repeat": 1.0
+        },
+        {
+            "model": "63_LightGBM",
+            "repeat": 2.0
+        },
+        {
+            "model": "7_Default_CatBoost",
+            "repeat": 5.0
+        },
+        {
+            "model": "7_Default_CatBoost_GoldenFeatures",
+            "repeat": 11.0
+        },
+        {
+            "model": "8_Default_NeuralNetwork",
+            "repeat": 2.0
+        }
+    ],
+    "predictions_fname": "Ensemble\\predictions_ensemble.csv",
+    "metric_name": "rmse",
+    "final_loss": 3831.1155533892047,
+    "train_time": 1.5351521968841553,
+    "is_stacked": false
+}

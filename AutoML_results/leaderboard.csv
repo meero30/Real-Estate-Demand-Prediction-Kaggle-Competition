@@ -1,0 +1,43 @@
+name,model_type,metric_type,metric_value,train_time
+1_DecisionTree,Decision Tree,rmse,22305.11417591711,4.0
+2_DecisionTree,Decision Tree,rmse,17023.430738018844,4.19
+3_DecisionTree,Decision Tree,rmse,16414.884527192335,4.06
+4_Linear,Linear,rmse,950811.0662520801,4.01
+5_Default_LightGBM,LightGBM,rmse,7015.878968763913,10.75
+6_Default_Xgboost,Xgboost,rmse,7625.251964818993,11.12
+7_Default_CatBoost,CatBoost,rmse,6146.416020190181,190.94
+8_Default_NeuralNetwork,Neural Network,rmse,43133.19348968555,8.83
+9_Default_RandomForest,Random Forest,rmse,24714.468477160113,71.97
+10_Default_ExtraTrees,Extra Trees,rmse,37595.722450350964,73.63
+20_LightGBM,LightGBM,rmse,9203.542050087088,10.15
+11_Xgboost,Xgboost,rmse,7863.661950707697,16.35
+29_CatBoost,CatBoost,rmse,8444.628699264995,525.3
+38_RandomForest,Random Forest,rmse,29476.64184269724,52.38
+47_ExtraTrees,Extra Trees,rmse,45786.40324332991,34.44
+56_NeuralNetwork,Neural Network,rmse,37829.64547706172,8.72
+21_LightGBM,LightGBM,rmse,10633.222666669653,9.03
+12_Xgboost,Xgboost,rmse,7646.548156550965,17.91
+30_CatBoost,CatBoost,rmse,8814.239423999845,189.36
+7_Default_CatBoost_GoldenFeatures,CatBoost,rmse,5551.656049179516,257.34
+57_CatBoost_GoldenFeatures,CatBoost,rmse,7829.3945605211675,109.28
+58_CatBoost,CatBoost,rmse,6574.5899357083035,98.8
+59_LightGBM,LightGBM,rmse,7015.878968763913,11.11
+60_LightGBM,LightGBM,rmse,7015.878968763913,11.29
+61_Xgboost,Xgboost,rmse,7082.688601775796,14.91
+62_CatBoost,CatBoost,rmse,7854.189189163272,122.15
+63_LightGBM,LightGBM,rmse,6539.659618621328,11.67
+64_LightGBM,LightGBM,rmse,7709.754747553085,12.1
+65_LightGBM,LightGBM,rmse,6539.659618621328,11.42
+66_LightGBM,LightGBM,rmse,7709.754747553085,11.96
+67_LightGBM,LightGBM,rmse,6539.659618621328,11.78
+68_LightGBM,LightGBM,rmse,7709.754747553085,12.31
+7_Default_CatBoost_BoostOnErrors,CatBoost,rmse,6626.836158405259,169.85
+Ensemble,Ensemble,rmse,3831.1155533892047,1.54
+7_Default_CatBoost_GoldenFeatures_Stacked,CatBoost,rmse,5820.423470919474,149.01
+65_LightGBM_Stacked,LightGBM,rmse,4495.534527857248,10.12
+61_Xgboost_Stacked,Xgboost,rmse,5218.267199762789,10.41
+9_Default_RandomForest_Stacked,Random Forest,rmse,16697.441388544485,57.43
+56_NeuralNetwork_Stacked,Neural Network,rmse,66236.9561214297,11.63
+67_LightGBM_Stacked,LightGBM,rmse,4495.534527857248,9.87
+6_Default_Xgboost_Stacked,Xgboost,rmse,5124.857612782355,10.65
+Ensemble_Stacked,Ensemble,rmse,3636.1073845350334,1.3

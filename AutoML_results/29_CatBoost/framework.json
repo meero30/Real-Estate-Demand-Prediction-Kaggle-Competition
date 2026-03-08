@@ -1,0 +1,999 @@
+{
+    "uid": "ddb3cd78-83a1-41f1-8766-7c6c180cea99",
+    "name": "29_CatBoost",
+    "preprocessing": [
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "scale_y": {
+                "scale": [
+                    1.7899362846987494
+                ],
+                "mean": [
+                    9.170532447345751
+                ],
+                "var": [
+                    3.2038719032811622
+                ],
+                "n_samples_seen": 4630,
+                "n_features_in": 1,
+                "columns": [
+                    "target"
+                ],
+                "scale_method": "scale_log_and_normal",
+                "X_min_values": [
+                    50.95
+                ]
+            },
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "scale_log_and_normal"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "scale_y": {
+                "scale": [
+                    1.795809322105344
+                ],
+                "mean": [
+                    9.178493392418432
+                ],
+                "var": [
+                    3.2249311213604552
+                ],
+                "n_samples_seen": 4630,
+                "n_features_in": 1,
+                "columns": [
+                    "target"
+                ],
+                "scale_method": "scale_log_and_normal",
+                "X_min_values": [
+                    50.95
+                ]
+            },
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "scale_log_and_normal"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "scale_y": {
+                "scale": [
+                    1.8034439257327894
+                ],
+                "mean": [
+                    9.16956400135469
+                ],
+                "var": [
+                    3.2524099932624946
+                ],
+                "n_samples_seen": 4630,
+                "n_features_in": 1,
+                "columns": [
+                    "target"
+                ],
+                "scale_method": "scale_log_and_normal",
+                "X_min_values": [
+                    50.95
+                ]
+            },
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "scale_log_and_normal"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "scale_y": {
+                "scale": [
+                    1.7973399500540403
+                ],
+                "mean": [
+                    9.162959440627468
+                ],
+                "var": [
+                    3.2304308960602603
+                ],
+                "n_samples_seen": 4630,
+                "n_features_in": 1,
+                "columns": [
+                    "target"
+                ],
+                "scale_method": "scale_log_and_normal",
+                "X_min_values": [
+                    50.95
+                ]
+            },
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "scale_log_and_normal"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "scale_y": {
+                "scale": [
+                    1.7975584104825655
+                ],
+                "mean": [
+                    9.158189956385767
+                ],
+                "var": [
+                    3.2312162390966073
+                ],
+                "n_samples_seen": 4630,
+                "n_features_in": 1,
+                "columns": [
+                    "target"
+                ],
+                "scale_method": "scale_log_and_normal",
+                "X_min_values": [
+                    50.95
+                ]
+            },
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "scale_log_and_normal"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "scale_y": {
+                "scale": [
+                    1.8237376856057268
+                ],
+                "mean": [
+                    9.160897156864571
+                ],
+                "var": [
+                    3.3260191458985324
+                ],
+                "n_samples_seen": 4631,
+                "n_features_in": 1,
+                "columns": [
+                    "target"
+                ],
+                "scale_method": "scale_log_and_normal",
+                "X_min_values": [
+                    76.04
+                ]
+            },
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "scale_log_and_normal"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "scale_y": {
+                "scale": [
+                    1.799253731828456
+                ],
+                "mean": [
+                    9.164074511195308
+                ],
+                "var": [
+                    3.2373139914986258
+                ],
+                "n_samples_seen": 4631,
+                "n_features_in": 1,
+                "columns": [
+                    "target"
+                ],
+                "scale_method": "scale_log_and_normal",
+                "X_min_values": [
+                    50.95
+                ]
+            },
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "scale_log_and_normal"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "scale_y": {
+                "scale": [
+                    1.7895639999877782
+                ],
+                "mean": [
+                    9.176706048842231
+                ],
+                "var": [
+                    3.2025393100522566
+                ],
+                "n_samples_seen": 4631,
+                "n_features_in": 1,
+                "columns": [
+                    "target"
+                ],
+                "scale_method": "scale_log_and_normal",
+                "X_min_values": [
+                    50.95
+                ]
+            },
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "scale_log_and_normal"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "scale_y": {
+                "scale": [
+                    1.7825661638111021
+                ],
+                "mean": [
+                    9.184935804592131
+                ],
+                "var": [
+                    3.177542128364229
+                ],
+                "n_samples_seen": 4631,
+                "n_features_in": 1,
+                "columns": [
+                    "target"
+                ],
+                "scale_method": "scale_log_and_normal",
+                "X_min_values": [
+                    50.95
+                ]
+            },
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "scale_log_and_normal"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "scale_y": {
+                "scale": [
+                    1.7946488280732689
+                ],
+                "mean": [
+                    9.172264704523593
+                ],
+                "var": [
+                    3.2207644161047573
+                ],
+                "n_samples_seen": 4631,
+                "n_features_in": 1,
+                "columns": [
+                    "target"
+                ],
+                "scale_method": "scale_log_and_normal",
+                "X_min_values": [
+                    50.95
+                ]
+            },
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude",
+                    "scale_log_and_normal"
+                ],
+                "ml_task": "regression"
+            }
+        }
+    ],
+    "learners": [
+        {
+            "library_version": "1.2.8",
+            "algorithm_name": "CatBoost",
+            "algorithm_short_name": "CatBoost",
+            "uid": "f9395aa0-5ed9-4650-878b-66b3576571ec",
+            "params": {
+                "model_type": "CatBoost",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1235,
+                "learning_rate": 0.05,
+                "depth": 8,
+                "rsm": 0.8,
+                "loss_function": "RMSE",
+                "eval_metric": "RMSE",
+                "explain_level": 0
+            },
+            "name": "learner_fold_0",
+            "best_ntree_limit": 2246
+        },
+        {
+            "library_version": "1.2.8",
+            "algorithm_name": "CatBoost",
+            "algorithm_short_name": "CatBoost",
+            "uid": "15f08be8-1335-402f-a5ba-5846925b8232",
+            "params": {
+                "model_type": "CatBoost",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1235,
+                "learning_rate": 0.05,
+                "depth": 8,
+                "rsm": 0.8,
+                "loss_function": "RMSE",
+                "eval_metric": "RMSE",
+                "explain_level": 0
+            },
+            "name": "learner_fold_1",
+            "best_ntree_limit": 2248
+        },
+        {
+            "library_version": "1.2.8",
+            "algorithm_name": "CatBoost",
+            "algorithm_short_name": "CatBoost",
+            "uid": "4580f2db-0bc9-4ed6-8d04-b10124df2a28",
+            "params": {
+                "model_type": "CatBoost",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1235,
+                "learning_rate": 0.05,
+                "depth": 8,
+                "rsm": 0.8,
+                "loss_function": "RMSE",
+                "eval_metric": "RMSE",
+                "explain_level": 0
+            },
+            "name": "learner_fold_2",
+            "best_ntree_limit": 2239
+        },
+        {
+            "library_version": "1.2.8",
+            "algorithm_name": "CatBoost",
+            "algorithm_short_name": "CatBoost",
+            "uid": "9a0050bf-710e-42df-8537-6b868c1e81f1",
+            "params": {
+                "model_type": "CatBoost",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1235,
+                "learning_rate": 0.05,
+                "depth": 8,
+                "rsm": 0.8,
+                "loss_function": "RMSE",
+                "eval_metric": "RMSE",
+                "explain_level": 0
+            },
+            "name": "learner_fold_3",
+            "best_ntree_limit": 1564
+        },
+        {
+            "library_version": "1.2.8",
+            "algorithm_name": "CatBoost",
+            "algorithm_short_name": "CatBoost",
+            "uid": "77636a84-c175-40c7-a260-1fb8518f4d6b",
+            "params": {
+                "model_type": "CatBoost",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1235,
+                "learning_rate": 0.05,
+                "depth": 8,
+                "rsm": 0.8,
+                "loss_function": "RMSE",
+                "eval_metric": "RMSE",
+                "explain_level": 0
+            },
+            "name": "learner_fold_4",
+            "best_ntree_limit": 1911
+        },
+        {
+            "library_version": "1.2.8",
+            "algorithm_name": "CatBoost",
+            "algorithm_short_name": "CatBoost",
+            "uid": "93e6260e-13dd-4704-b932-b3af3af396ad",
+            "params": {
+                "model_type": "CatBoost",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1235,
+                "learning_rate": 0.05,
+                "depth": 8,
+                "rsm": 0.8,
+                "loss_function": "RMSE",
+                "eval_metric": "RMSE",
+                "explain_level": 0
+            },
+            "name": "learner_fold_5",
+            "best_ntree_limit": 1628
+        },
+        {
+            "library_version": "1.2.8",
+            "algorithm_name": "CatBoost",
+            "algorithm_short_name": "CatBoost",
+            "uid": "281f740a-b543-4cbb-b70f-50eb1f70a050",
+            "params": {
+                "model_type": "CatBoost",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1235,
+                "learning_rate": 0.05,
+                "depth": 8,
+                "rsm": 0.8,
+                "loss_function": "RMSE",
+                "eval_metric": "RMSE",
+                "explain_level": 0
+            },
+            "name": "learner_fold_6",
+            "best_ntree_limit": 1907
+        },
+        {
+            "library_version": "1.2.8",
+            "algorithm_name": "CatBoost",
+            "algorithm_short_name": "CatBoost",
+            "uid": "467892e8-e5d6-4489-9230-2e85976c0199",
+            "params": {
+                "model_type": "CatBoost",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1235,
+                "learning_rate": 0.05,
+                "depth": 8,
+                "rsm": 0.8,
+                "loss_function": "RMSE",
+                "eval_metric": "RMSE",
+                "explain_level": 0
+            },
+            "name": "learner_fold_7",
+            "best_ntree_limit": 1901
+        },
+        {
+            "library_version": "1.2.8",
+            "algorithm_name": "CatBoost",
+            "algorithm_short_name": "CatBoost",
+            "uid": "d2fbd1c6-11ed-4a13-83d1-9c2fd12fffd9",
+            "params": {
+                "model_type": "CatBoost",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1235,
+                "learning_rate": 0.05,
+                "depth": 8,
+                "rsm": 0.8,
+                "loss_function": "RMSE",
+                "eval_metric": "RMSE",
+                "explain_level": 0
+            },
+            "name": "learner_fold_8",
+            "best_ntree_limit": 2253
+        },
+        {
+            "library_version": "1.2.8",
+            "algorithm_name": "CatBoost",
+            "algorithm_short_name": "CatBoost",
+            "uid": "201fc878-9185-4621-88b0-983b5a5b27ad",
+            "params": {
+                "model_type": "CatBoost",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1235,
+                "learning_rate": 0.05,
+                "depth": 8,
+                "rsm": 0.8,
+                "loss_function": "RMSE",
+                "eval_metric": "RMSE",
+                "explain_level": 0
+            },
+            "name": "learner_fold_9",
+            "best_ntree_limit": 1191
+        }
+    ],
+    "params": {
+        "additional": {
+            "max_rounds": 10000,
+            "early_stopping_rounds": 50,
+            "max_rows_limit": null,
+            "max_cols_limit": null
+        },
+        "preprocessing": {
+            "columns_preprocessing": {
+                "\u79df\u8d2d": [
+                    "remove_column"
+                ],
+                "office_building_industrial_building_industrial_building": [
+                    "remove_column"
+                ],
+                "transportation_facilities_service_light_rail_station": [
+                    "remove_column"
+                ],
+                "number_of_shopping_malls_with_street_facing_shops": [
+                    "remove_column"
+                ],
+                "number_of_key_focus_malls": [
+                    "remove_column"
+                ],
+                "shopping_malls_with_street_facing_shops_dense": [
+                    "remove_column"
+                ],
+                "key_focus_malls_dense": [
+                    "remove_column"
+                ],
+                "transportation_facilities_service_light_rail_station_dense": [
+                    "remove_column"
+                ],
+                "office_building_industrial_building_industrial_building_dense": [
+                    "remove_column"
+                ]
+            },
+            "target_preprocessing": [
+                "na_exclude",
+                "scale_log_and_normal"
+            ],
+            "ml_task": "regression"
+        },
+        "validation_strategy": {
+            "validation_type": "kfold",
+            "shuffle": true,
+            "X_path": "AutoML_results\\X.data",
+            "y_path": "AutoML_results\\y.data",
+            "results_path": "AutoML_results",
+            "k_folds": 10
+        },
+        "learner": {
+            "model_type": "CatBoost",
+            "ml_task": "regression",
+            "n_jobs": -1,
+            "seed": 1235,
+            "learning_rate": 0.05,
+            "depth": 8,
+            "rsm": 0.8,
+            "loss_function": "RMSE",
+            "eval_metric": "RMSE",
+            "explain_level": 0
+        },
+        "automl_random_state": 1234,
+        "ml_task": "regression",
+        "explain_level": 0,
+        "name": "29_CatBoost",
+        "status": "initialized",
+        "final_loss": null,
+        "train_time": null,
+        "data_type": "original",
+        "max_time_for_learner": 60
+    },
+    "saved": [
+        "29_CatBoost\\learner_fold_0.catboost",
+        "29_CatBoost\\learner_fold_1.catboost",
+        "29_CatBoost\\learner_fold_2.catboost",
+        "29_CatBoost\\learner_fold_3.catboost",
+        "29_CatBoost\\learner_fold_4.catboost",
+        "29_CatBoost\\learner_fold_5.catboost",
+        "29_CatBoost\\learner_fold_6.catboost",
+        "29_CatBoost\\learner_fold_7.catboost",
+        "29_CatBoost\\learner_fold_8.catboost",
+        "29_CatBoost\\learner_fold_9.catboost"
+    ],
+    "predictions_fname": "29_CatBoost\\predictions_out_of_folds.csv",
+    "metric_name": "rmse",
+    "final_loss": "8444.628699264995",
+    "train_time": 524.8047285079956,
+    "is_stacked": false,
+    "joblib_version": "1.5.2"
+}

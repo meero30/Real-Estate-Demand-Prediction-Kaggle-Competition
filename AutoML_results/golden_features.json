@@ -1,0 +1,140 @@
+{
+    "new_features": [
+        {
+            "feature1": "price_new_house_transactions",
+            "feature2": "area_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.0322631704
+        },
+        {
+            "feature1": "total_price_per_unit_new_house_transactions",
+            "feature2": "num_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.0339165619
+        },
+        {
+            "feature1": "price_new_house_transactions",
+            "feature2": "num_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.0643026391
+        },
+        {
+            "feature1": "total_price_per_unit_new_house_transactions",
+            "feature2": "area_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.0680526056
+        },
+        {
+            "feature1": "price_new_house_transactions_nearby_sectors",
+            "feature2": "area_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.07907718
+        },
+        {
+            "feature1": "total_price_per_unit_new_house_transactions_nearby_sectors",
+            "feature2": "area_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.0850116466
+        },
+        {
+            "feature1": "price_pre_owned_house_transactions",
+            "feature2": "area_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.090180558
+        },
+        {
+            "feature1": "total_price_per_unit_new_house_transactions",
+            "feature2": "area_new_house_transactions",
+            "operation": "sum",
+            "score": 0.1005535508
+        },
+        {
+            "feature1": "surrounding_housing_average_price",
+            "feature2": "area_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.1040454651
+        },
+        {
+            "feature1": "surrounding_shop_average_rent",
+            "feature2": "area_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.1309591157
+        },
+        {
+            "feature1": "price_new_house_transactions_nearby_sectors",
+            "feature2": "num_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.1367421387
+        },
+        {
+            "feature1": "surrounding_housing_average_price",
+            "feature2": "num_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.1406729192
+        },
+        {
+            "feature1": "number_of_catering_food_stores",
+            "feature2": "area_new_house_transactions",
+            "operation": "sum",
+            "score": 0.1407993714
+        },
+        {
+            "feature1": "total_price_per_unit_new_house_transactions_nearby_sectors",
+            "feature2": "area_new_house_transactions",
+            "operation": "sum",
+            "score": 0.1409230411
+        },
+        {
+            "feature1": "surrounding_shop_average_rent",
+            "feature2": "area_new_house_transactions",
+            "operation": "sum",
+            "score": 0.1410448733
+        },
+        {
+            "feature1": "area_new_house_transactions",
+            "feature2": "num_new_house_transactions_nearby_sectors",
+            "operation": "diff",
+            "score": 0.1414835404
+        },
+        {
+            "feature1": "num_pre_owned_house_transactions",
+            "feature2": "area_new_house_transactions",
+            "operation": "sum",
+            "score": 0.141484108
+        },
+        {
+            "feature1": "number_of_home_appliance_stores",
+            "feature2": "area_new_house_transactions",
+            "operation": "sum",
+            "score": 0.1450010095
+        },
+        {
+            "feature1": "total_price_per_unit_new_house_transactions_nearby_sectors",
+            "feature2": "num_new_house_transactions",
+            "operation": "multiply",
+            "score": 0.1454383824
+        }
+    ],
+    "new_columns": [
+        "price_new_house_transactions_multiply_area_new_house_transactions",
+        "total_price_per_unit_new_house_transactions_multiply_num_new_house_transactions",
+        "price_new_house_transactions_multiply_num_new_house_transactions",
+        "total_price_per_unit_new_house_transactions_multiply_area_new_house_transactions",
+        "price_new_house_transactions_nearby_sectors_multiply_area_new_house_transactions",
+        "total_price_per_unit_new_house_transactions_nearby_sectors_multiply_area_new_house_transactions",
+        "price_pre_owned_house_transactions_multiply_area_new_house_transactions",
+        "total_price_per_unit_new_house_transactions_sum_area_new_house_transactions",
+        "surrounding_housing_average_price_multiply_area_new_house_transactions",
+        "surrounding_shop_average_rent_multiply_area_new_house_transactions",
+        "price_new_house_transactions_nearby_sectors_multiply_num_new_house_transactions",
+        "surrounding_housing_average_price_multiply_num_new_house_transactions",
+        "number_of_catering_food_stores_sum_area_new_house_transactions",
+        "total_price_per_unit_new_house_transactions_nearby_sectors_sum_area_new_house_transactions",
+        "surrounding_shop_average_rent_sum_area_new_house_transactions",
+        "area_new_house_transactions_diff_num_new_house_transactions_nearby_sectors",
+        "num_pre_owned_house_transactions_sum_area_new_house_transactions",
+        "number_of_home_appliance_stores_sum_area_new_house_transactions",
+        "total_price_per_unit_new_house_transactions_nearby_sectors_multiply_num_new_house_transactions"
+    ],
+    "ml_task": "regression"
+}

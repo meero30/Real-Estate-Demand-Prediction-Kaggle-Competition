@@ -1,0 +1,1859 @@
+{
+    "uid": "6d0419e6-ceb1-48fc-88be-4045edb9bf9a",
+    "name": "3_DecisionTree",
+    "preprocessing": [
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "categorical": [
+                {
+                    "convert_method": "categorical_to_int",
+                    "convert_params": {
+                        "sector": {
+                            "sector 1": 0,
+                            "sector 10": 1,
+                            "sector 11": 2,
+                            "sector 12": 3,
+                            "sector 13": 4,
+                            "sector 14": 5,
+                            "sector 15": 6,
+                            "sector 16": 7,
+                            "sector 17": 8,
+                            "sector 18": 9,
+                            "sector 19": 10,
+                            "sector 2": 11,
+                            "sector 20": 12,
+                            "sector 21": 13,
+                            "sector 22": 14,
+                            "sector 23": 15,
+                            "sector 24": 16,
+                            "sector 25": 17,
+                            "sector 26": 18,
+                            "sector 27": 19,
+                            "sector 28": 20,
+                            "sector 29": 21,
+                            "sector 3": 22,
+                            "sector 30": 23,
+                            "sector 31": 24,
+                            "sector 32": 25,
+                            "sector 33": 26,
+                            "sector 34": 27,
+                            "sector 35": 28,
+                            "sector 36": 29,
+                            "sector 37": 30,
+                            "sector 38": 31,
+                            "sector 39": 32,
+                            "sector 4": 33,
+                            "sector 40": 34,
+                            "sector 41": 35,
+                            "sector 42": 36,
+                            "sector 43": 37,
+                            "sector 44": 38,
+                            "sector 45": 39,
+                            "sector 46": 40,
+                            "sector 47": 41,
+                            "sector 48": 42,
+                            "sector 49": 43,
+                            "sector 5": 44,
+                            "sector 50": 45,
+                            "sector 51": 46,
+                            "sector 52": 47,
+                            "sector 53": 48,
+                            "sector 54": 49,
+                            "sector 55": 50,
+                            "sector 56": 51,
+                            "sector 57": 52,
+                            "sector 58": 53,
+                            "sector 59": 54,
+                            "sector 6": 55,
+                            "sector 60": 56,
+                            "sector 61": 57,
+                            "sector 62": 58,
+                            "sector 63": 59,
+                            "sector 64": 60,
+                            "sector 65": 61,
+                            "sector 66": 62,
+                            "sector 67": 63,
+                            "sector 68": 64,
+                            "sector 69": 65,
+                            "sector 7": 66,
+                            "sector 70": 67,
+                            "sector 71": 68,
+                            "sector 72": 69,
+                            "sector 73": 70,
+                            "sector 74": 71,
+                            "sector 75": 72,
+                            "sector 76": 73,
+                            "sector 77": 74,
+                            "sector 78": 75,
+                            "sector 79": 76,
+                            "sector 8": 77,
+                            "sector 80": 78,
+                            "sector 81": 79,
+                            "sector 82": 80,
+                            "sector 83": 81,
+                            "sector 84": 82,
+                            "sector 85": 83,
+                            "sector 86": 84,
+                            "sector 87": 85,
+                            "sector 88": 86,
+                            "sector 89": 87,
+                            "sector 9": 88,
+                            "sector 90": 89,
+                            "sector 91": 90,
+                            "sector 92": 91,
+                            "sector 93": 92,
+                            "sector 94": 93,
+                            "sector 95": 94,
+                            "sector 96": 95
+                        }
+                    },
+                    "columns": [
+                        "sector"
+                    ]
+                }
+            ],
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "sector": [
+                        "categorical_to_int"
+                    ],
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "categorical": [
+                {
+                    "convert_method": "categorical_to_int",
+                    "convert_params": {
+                        "sector": {
+                            "sector 1": 0,
+                            "sector 10": 1,
+                            "sector 11": 2,
+                            "sector 12": 3,
+                            "sector 13": 4,
+                            "sector 14": 5,
+                            "sector 15": 6,
+                            "sector 16": 7,
+                            "sector 17": 8,
+                            "sector 18": 9,
+                            "sector 19": 10,
+                            "sector 2": 11,
+                            "sector 20": 12,
+                            "sector 21": 13,
+                            "sector 22": 14,
+                            "sector 23": 15,
+                            "sector 24": 16,
+                            "sector 25": 17,
+                            "sector 26": 18,
+                            "sector 27": 19,
+                            "sector 28": 20,
+                            "sector 29": 21,
+                            "sector 3": 22,
+                            "sector 30": 23,
+                            "sector 31": 24,
+                            "sector 32": 25,
+                            "sector 33": 26,
+                            "sector 34": 27,
+                            "sector 35": 28,
+                            "sector 36": 29,
+                            "sector 37": 30,
+                            "sector 38": 31,
+                            "sector 39": 32,
+                            "sector 4": 33,
+                            "sector 40": 34,
+                            "sector 41": 35,
+                            "sector 42": 36,
+                            "sector 43": 37,
+                            "sector 44": 38,
+                            "sector 45": 39,
+                            "sector 46": 40,
+                            "sector 47": 41,
+                            "sector 48": 42,
+                            "sector 49": 43,
+                            "sector 5": 44,
+                            "sector 50": 45,
+                            "sector 51": 46,
+                            "sector 52": 47,
+                            "sector 53": 48,
+                            "sector 54": 49,
+                            "sector 55": 50,
+                            "sector 56": 51,
+                            "sector 57": 52,
+                            "sector 58": 53,
+                            "sector 59": 54,
+                            "sector 6": 55,
+                            "sector 60": 56,
+                            "sector 61": 57,
+                            "sector 62": 58,
+                            "sector 63": 59,
+                            "sector 64": 60,
+                            "sector 65": 61,
+                            "sector 66": 62,
+                            "sector 67": 63,
+                            "sector 68": 64,
+                            "sector 69": 65,
+                            "sector 7": 66,
+                            "sector 70": 67,
+                            "sector 71": 68,
+                            "sector 72": 69,
+                            "sector 73": 70,
+                            "sector 74": 71,
+                            "sector 75": 72,
+                            "sector 76": 73,
+                            "sector 77": 74,
+                            "sector 78": 75,
+                            "sector 79": 76,
+                            "sector 8": 77,
+                            "sector 80": 78,
+                            "sector 81": 79,
+                            "sector 82": 80,
+                            "sector 83": 81,
+                            "sector 84": 82,
+                            "sector 85": 83,
+                            "sector 86": 84,
+                            "sector 87": 85,
+                            "sector 88": 86,
+                            "sector 89": 87,
+                            "sector 9": 88,
+                            "sector 90": 89,
+                            "sector 91": 90,
+                            "sector 92": 91,
+                            "sector 93": 92,
+                            "sector 94": 93,
+                            "sector 95": 94,
+                            "sector 96": 95
+                        }
+                    },
+                    "columns": [
+                        "sector"
+                    ]
+                }
+            ],
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "sector": [
+                        "categorical_to_int"
+                    ],
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "categorical": [
+                {
+                    "convert_method": "categorical_to_int",
+                    "convert_params": {
+                        "sector": {
+                            "sector 1": 0,
+                            "sector 10": 1,
+                            "sector 11": 2,
+                            "sector 12": 3,
+                            "sector 13": 4,
+                            "sector 14": 5,
+                            "sector 15": 6,
+                            "sector 16": 7,
+                            "sector 17": 8,
+                            "sector 18": 9,
+                            "sector 19": 10,
+                            "sector 2": 11,
+                            "sector 20": 12,
+                            "sector 21": 13,
+                            "sector 22": 14,
+                            "sector 23": 15,
+                            "sector 24": 16,
+                            "sector 25": 17,
+                            "sector 26": 18,
+                            "sector 27": 19,
+                            "sector 28": 20,
+                            "sector 29": 21,
+                            "sector 3": 22,
+                            "sector 30": 23,
+                            "sector 31": 24,
+                            "sector 32": 25,
+                            "sector 33": 26,
+                            "sector 34": 27,
+                            "sector 35": 28,
+                            "sector 36": 29,
+                            "sector 37": 30,
+                            "sector 38": 31,
+                            "sector 39": 32,
+                            "sector 4": 33,
+                            "sector 40": 34,
+                            "sector 41": 35,
+                            "sector 42": 36,
+                            "sector 43": 37,
+                            "sector 44": 38,
+                            "sector 45": 39,
+                            "sector 46": 40,
+                            "sector 47": 41,
+                            "sector 48": 42,
+                            "sector 49": 43,
+                            "sector 5": 44,
+                            "sector 50": 45,
+                            "sector 51": 46,
+                            "sector 52": 47,
+                            "sector 53": 48,
+                            "sector 54": 49,
+                            "sector 55": 50,
+                            "sector 56": 51,
+                            "sector 57": 52,
+                            "sector 58": 53,
+                            "sector 59": 54,
+                            "sector 6": 55,
+                            "sector 60": 56,
+                            "sector 61": 57,
+                            "sector 62": 58,
+                            "sector 63": 59,
+                            "sector 64": 60,
+                            "sector 65": 61,
+                            "sector 66": 62,
+                            "sector 67": 63,
+                            "sector 68": 64,
+                            "sector 69": 65,
+                            "sector 7": 66,
+                            "sector 70": 67,
+                            "sector 71": 68,
+                            "sector 72": 69,
+                            "sector 73": 70,
+                            "sector 74": 71,
+                            "sector 75": 72,
+                            "sector 76": 73,
+                            "sector 77": 74,
+                            "sector 78": 75,
+                            "sector 79": 76,
+                            "sector 8": 77,
+                            "sector 80": 78,
+                            "sector 81": 79,
+                            "sector 82": 80,
+                            "sector 83": 81,
+                            "sector 84": 82,
+                            "sector 85": 83,
+                            "sector 86": 84,
+                            "sector 87": 85,
+                            "sector 88": 86,
+                            "sector 89": 87,
+                            "sector 9": 88,
+                            "sector 90": 89,
+                            "sector 91": 90,
+                            "sector 92": 91,
+                            "sector 93": 92,
+                            "sector 94": 93,
+                            "sector 95": 94,
+                            "sector 96": 95
+                        }
+                    },
+                    "columns": [
+                        "sector"
+                    ]
+                }
+            ],
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "sector": [
+                        "categorical_to_int"
+                    ],
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "categorical": [
+                {
+                    "convert_method": "categorical_to_int",
+                    "convert_params": {
+                        "sector": {
+                            "sector 1": 0,
+                            "sector 10": 1,
+                            "sector 11": 2,
+                            "sector 12": 3,
+                            "sector 13": 4,
+                            "sector 14": 5,
+                            "sector 15": 6,
+                            "sector 16": 7,
+                            "sector 17": 8,
+                            "sector 18": 9,
+                            "sector 19": 10,
+                            "sector 2": 11,
+                            "sector 20": 12,
+                            "sector 21": 13,
+                            "sector 22": 14,
+                            "sector 23": 15,
+                            "sector 24": 16,
+                            "sector 25": 17,
+                            "sector 26": 18,
+                            "sector 27": 19,
+                            "sector 28": 20,
+                            "sector 29": 21,
+                            "sector 3": 22,
+                            "sector 30": 23,
+                            "sector 31": 24,
+                            "sector 32": 25,
+                            "sector 33": 26,
+                            "sector 34": 27,
+                            "sector 35": 28,
+                            "sector 36": 29,
+                            "sector 37": 30,
+                            "sector 38": 31,
+                            "sector 39": 32,
+                            "sector 4": 33,
+                            "sector 40": 34,
+                            "sector 41": 35,
+                            "sector 42": 36,
+                            "sector 43": 37,
+                            "sector 44": 38,
+                            "sector 45": 39,
+                            "sector 46": 40,
+                            "sector 47": 41,
+                            "sector 48": 42,
+                            "sector 49": 43,
+                            "sector 5": 44,
+                            "sector 50": 45,
+                            "sector 51": 46,
+                            "sector 52": 47,
+                            "sector 53": 48,
+                            "sector 54": 49,
+                            "sector 55": 50,
+                            "sector 56": 51,
+                            "sector 57": 52,
+                            "sector 58": 53,
+                            "sector 59": 54,
+                            "sector 6": 55,
+                            "sector 60": 56,
+                            "sector 61": 57,
+                            "sector 62": 58,
+                            "sector 63": 59,
+                            "sector 64": 60,
+                            "sector 65": 61,
+                            "sector 66": 62,
+                            "sector 67": 63,
+                            "sector 68": 64,
+                            "sector 69": 65,
+                            "sector 7": 66,
+                            "sector 70": 67,
+                            "sector 71": 68,
+                            "sector 72": 69,
+                            "sector 73": 70,
+                            "sector 74": 71,
+                            "sector 75": 72,
+                            "sector 76": 73,
+                            "sector 77": 74,
+                            "sector 78": 75,
+                            "sector 79": 76,
+                            "sector 8": 77,
+                            "sector 80": 78,
+                            "sector 81": 79,
+                            "sector 82": 80,
+                            "sector 83": 81,
+                            "sector 84": 82,
+                            "sector 85": 83,
+                            "sector 86": 84,
+                            "sector 87": 85,
+                            "sector 88": 86,
+                            "sector 89": 87,
+                            "sector 9": 88,
+                            "sector 90": 89,
+                            "sector 91": 90,
+                            "sector 92": 91,
+                            "sector 93": 92,
+                            "sector 94": 93,
+                            "sector 95": 94,
+                            "sector 96": 95
+                        }
+                    },
+                    "columns": [
+                        "sector"
+                    ]
+                }
+            ],
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "sector": [
+                        "categorical_to_int"
+                    ],
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "categorical": [
+                {
+                    "convert_method": "categorical_to_int",
+                    "convert_params": {
+                        "sector": {
+                            "sector 1": 0,
+                            "sector 10": 1,
+                            "sector 11": 2,
+                            "sector 12": 3,
+                            "sector 13": 4,
+                            "sector 14": 5,
+                            "sector 15": 6,
+                            "sector 16": 7,
+                            "sector 17": 8,
+                            "sector 18": 9,
+                            "sector 19": 10,
+                            "sector 2": 11,
+                            "sector 20": 12,
+                            "sector 21": 13,
+                            "sector 22": 14,
+                            "sector 23": 15,
+                            "sector 24": 16,
+                            "sector 25": 17,
+                            "sector 26": 18,
+                            "sector 27": 19,
+                            "sector 28": 20,
+                            "sector 29": 21,
+                            "sector 3": 22,
+                            "sector 30": 23,
+                            "sector 31": 24,
+                            "sector 32": 25,
+                            "sector 33": 26,
+                            "sector 34": 27,
+                            "sector 35": 28,
+                            "sector 36": 29,
+                            "sector 37": 30,
+                            "sector 38": 31,
+                            "sector 39": 32,
+                            "sector 4": 33,
+                            "sector 40": 34,
+                            "sector 41": 35,
+                            "sector 42": 36,
+                            "sector 43": 37,
+                            "sector 44": 38,
+                            "sector 45": 39,
+                            "sector 46": 40,
+                            "sector 47": 41,
+                            "sector 48": 42,
+                            "sector 49": 43,
+                            "sector 5": 44,
+                            "sector 50": 45,
+                            "sector 51": 46,
+                            "sector 52": 47,
+                            "sector 53": 48,
+                            "sector 54": 49,
+                            "sector 55": 50,
+                            "sector 56": 51,
+                            "sector 57": 52,
+                            "sector 58": 53,
+                            "sector 59": 54,
+                            "sector 6": 55,
+                            "sector 60": 56,
+                            "sector 61": 57,
+                            "sector 62": 58,
+                            "sector 63": 59,
+                            "sector 64": 60,
+                            "sector 65": 61,
+                            "sector 66": 62,
+                            "sector 67": 63,
+                            "sector 68": 64,
+                            "sector 69": 65,
+                            "sector 7": 66,
+                            "sector 70": 67,
+                            "sector 71": 68,
+                            "sector 72": 69,
+                            "sector 73": 70,
+                            "sector 74": 71,
+                            "sector 75": 72,
+                            "sector 76": 73,
+                            "sector 77": 74,
+                            "sector 78": 75,
+                            "sector 79": 76,
+                            "sector 8": 77,
+                            "sector 80": 78,
+                            "sector 81": 79,
+                            "sector 82": 80,
+                            "sector 83": 81,
+                            "sector 84": 82,
+                            "sector 85": 83,
+                            "sector 86": 84,
+                            "sector 87": 85,
+                            "sector 88": 86,
+                            "sector 89": 87,
+                            "sector 9": 88,
+                            "sector 90": 89,
+                            "sector 91": 90,
+                            "sector 92": 91,
+                            "sector 93": 92,
+                            "sector 94": 93,
+                            "sector 95": 94,
+                            "sector 96": 95
+                        }
+                    },
+                    "columns": [
+                        "sector"
+                    ]
+                }
+            ],
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "sector": [
+                        "categorical_to_int"
+                    ],
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "categorical": [
+                {
+                    "convert_method": "categorical_to_int",
+                    "convert_params": {
+                        "sector": {
+                            "sector 1": 0,
+                            "sector 10": 1,
+                            "sector 11": 2,
+                            "sector 12": 3,
+                            "sector 13": 4,
+                            "sector 14": 5,
+                            "sector 15": 6,
+                            "sector 16": 7,
+                            "sector 17": 8,
+                            "sector 18": 9,
+                            "sector 19": 10,
+                            "sector 2": 11,
+                            "sector 20": 12,
+                            "sector 21": 13,
+                            "sector 22": 14,
+                            "sector 23": 15,
+                            "sector 24": 16,
+                            "sector 25": 17,
+                            "sector 26": 18,
+                            "sector 27": 19,
+                            "sector 28": 20,
+                            "sector 29": 21,
+                            "sector 3": 22,
+                            "sector 30": 23,
+                            "sector 31": 24,
+                            "sector 32": 25,
+                            "sector 33": 26,
+                            "sector 34": 27,
+                            "sector 35": 28,
+                            "sector 36": 29,
+                            "sector 37": 30,
+                            "sector 38": 31,
+                            "sector 39": 32,
+                            "sector 4": 33,
+                            "sector 40": 34,
+                            "sector 41": 35,
+                            "sector 42": 36,
+                            "sector 43": 37,
+                            "sector 44": 38,
+                            "sector 45": 39,
+                            "sector 46": 40,
+                            "sector 47": 41,
+                            "sector 48": 42,
+                            "sector 49": 43,
+                            "sector 5": 44,
+                            "sector 50": 45,
+                            "sector 51": 46,
+                            "sector 52": 47,
+                            "sector 53": 48,
+                            "sector 54": 49,
+                            "sector 55": 50,
+                            "sector 56": 51,
+                            "sector 57": 52,
+                            "sector 58": 53,
+                            "sector 59": 54,
+                            "sector 6": 55,
+                            "sector 60": 56,
+                            "sector 61": 57,
+                            "sector 62": 58,
+                            "sector 63": 59,
+                            "sector 64": 60,
+                            "sector 65": 61,
+                            "sector 66": 62,
+                            "sector 67": 63,
+                            "sector 68": 64,
+                            "sector 69": 65,
+                            "sector 7": 66,
+                            "sector 70": 67,
+                            "sector 71": 68,
+                            "sector 72": 69,
+                            "sector 73": 70,
+                            "sector 74": 71,
+                            "sector 75": 72,
+                            "sector 76": 73,
+                            "sector 77": 74,
+                            "sector 78": 75,
+                            "sector 79": 76,
+                            "sector 8": 77,
+                            "sector 80": 78,
+                            "sector 81": 79,
+                            "sector 82": 80,
+                            "sector 83": 81,
+                            "sector 84": 82,
+                            "sector 85": 83,
+                            "sector 86": 84,
+                            "sector 87": 85,
+                            "sector 88": 86,
+                            "sector 89": 87,
+                            "sector 9": 88,
+                            "sector 90": 89,
+                            "sector 91": 90,
+                            "sector 92": 91,
+                            "sector 93": 92,
+                            "sector 94": 93,
+                            "sector 95": 94,
+                            "sector 96": 95
+                        }
+                    },
+                    "columns": [
+                        "sector"
+                    ]
+                }
+            ],
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "sector": [
+                        "categorical_to_int"
+                    ],
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "categorical": [
+                {
+                    "convert_method": "categorical_to_int",
+                    "convert_params": {
+                        "sector": {
+                            "sector 1": 0,
+                            "sector 10": 1,
+                            "sector 11": 2,
+                            "sector 12": 3,
+                            "sector 13": 4,
+                            "sector 14": 5,
+                            "sector 15": 6,
+                            "sector 16": 7,
+                            "sector 17": 8,
+                            "sector 18": 9,
+                            "sector 19": 10,
+                            "sector 2": 11,
+                            "sector 20": 12,
+                            "sector 21": 13,
+                            "sector 22": 14,
+                            "sector 23": 15,
+                            "sector 24": 16,
+                            "sector 25": 17,
+                            "sector 26": 18,
+                            "sector 27": 19,
+                            "sector 28": 20,
+                            "sector 29": 21,
+                            "sector 3": 22,
+                            "sector 30": 23,
+                            "sector 31": 24,
+                            "sector 32": 25,
+                            "sector 33": 26,
+                            "sector 34": 27,
+                            "sector 35": 28,
+                            "sector 36": 29,
+                            "sector 37": 30,
+                            "sector 38": 31,
+                            "sector 39": 32,
+                            "sector 4": 33,
+                            "sector 40": 34,
+                            "sector 41": 35,
+                            "sector 42": 36,
+                            "sector 43": 37,
+                            "sector 44": 38,
+                            "sector 45": 39,
+                            "sector 46": 40,
+                            "sector 47": 41,
+                            "sector 48": 42,
+                            "sector 49": 43,
+                            "sector 5": 44,
+                            "sector 50": 45,
+                            "sector 51": 46,
+                            "sector 52": 47,
+                            "sector 53": 48,
+                            "sector 54": 49,
+                            "sector 55": 50,
+                            "sector 56": 51,
+                            "sector 57": 52,
+                            "sector 58": 53,
+                            "sector 59": 54,
+                            "sector 6": 55,
+                            "sector 60": 56,
+                            "sector 61": 57,
+                            "sector 62": 58,
+                            "sector 63": 59,
+                            "sector 64": 60,
+                            "sector 65": 61,
+                            "sector 66": 62,
+                            "sector 67": 63,
+                            "sector 68": 64,
+                            "sector 69": 65,
+                            "sector 7": 66,
+                            "sector 70": 67,
+                            "sector 71": 68,
+                            "sector 72": 69,
+                            "sector 73": 70,
+                            "sector 74": 71,
+                            "sector 75": 72,
+                            "sector 76": 73,
+                            "sector 77": 74,
+                            "sector 78": 75,
+                            "sector 79": 76,
+                            "sector 8": 77,
+                            "sector 80": 78,
+                            "sector 81": 79,
+                            "sector 82": 80,
+                            "sector 83": 81,
+                            "sector 84": 82,
+                            "sector 85": 83,
+                            "sector 86": 84,
+                            "sector 87": 85,
+                            "sector 88": 86,
+                            "sector 89": 87,
+                            "sector 9": 88,
+                            "sector 90": 89,
+                            "sector 91": 90,
+                            "sector 92": 91,
+                            "sector 93": 92,
+                            "sector 94": 93,
+                            "sector 95": 94,
+                            "sector 96": 95
+                        }
+                    },
+                    "columns": [
+                        "sector"
+                    ]
+                }
+            ],
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "sector": [
+                        "categorical_to_int"
+                    ],
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "categorical": [
+                {
+                    "convert_method": "categorical_to_int",
+                    "convert_params": {
+                        "sector": {
+                            "sector 1": 0,
+                            "sector 10": 1,
+                            "sector 11": 2,
+                            "sector 12": 3,
+                            "sector 13": 4,
+                            "sector 14": 5,
+                            "sector 15": 6,
+                            "sector 16": 7,
+                            "sector 17": 8,
+                            "sector 18": 9,
+                            "sector 19": 10,
+                            "sector 2": 11,
+                            "sector 20": 12,
+                            "sector 21": 13,
+                            "sector 22": 14,
+                            "sector 23": 15,
+                            "sector 24": 16,
+                            "sector 25": 17,
+                            "sector 26": 18,
+                            "sector 27": 19,
+                            "sector 28": 20,
+                            "sector 29": 21,
+                            "sector 3": 22,
+                            "sector 30": 23,
+                            "sector 31": 24,
+                            "sector 32": 25,
+                            "sector 33": 26,
+                            "sector 34": 27,
+                            "sector 35": 28,
+                            "sector 36": 29,
+                            "sector 37": 30,
+                            "sector 38": 31,
+                            "sector 39": 32,
+                            "sector 4": 33,
+                            "sector 40": 34,
+                            "sector 41": 35,
+                            "sector 42": 36,
+                            "sector 43": 37,
+                            "sector 44": 38,
+                            "sector 45": 39,
+                            "sector 46": 40,
+                            "sector 47": 41,
+                            "sector 48": 42,
+                            "sector 49": 43,
+                            "sector 5": 44,
+                            "sector 50": 45,
+                            "sector 51": 46,
+                            "sector 52": 47,
+                            "sector 53": 48,
+                            "sector 54": 49,
+                            "sector 55": 50,
+                            "sector 56": 51,
+                            "sector 57": 52,
+                            "sector 58": 53,
+                            "sector 59": 54,
+                            "sector 6": 55,
+                            "sector 60": 56,
+                            "sector 61": 57,
+                            "sector 62": 58,
+                            "sector 63": 59,
+                            "sector 64": 60,
+                            "sector 65": 61,
+                            "sector 66": 62,
+                            "sector 67": 63,
+                            "sector 68": 64,
+                            "sector 69": 65,
+                            "sector 7": 66,
+                            "sector 70": 67,
+                            "sector 71": 68,
+                            "sector 72": 69,
+                            "sector 73": 70,
+                            "sector 74": 71,
+                            "sector 75": 72,
+                            "sector 76": 73,
+                            "sector 77": 74,
+                            "sector 78": 75,
+                            "sector 79": 76,
+                            "sector 8": 77,
+                            "sector 80": 78,
+                            "sector 81": 79,
+                            "sector 82": 80,
+                            "sector 83": 81,
+                            "sector 84": 82,
+                            "sector 85": 83,
+                            "sector 86": 84,
+                            "sector 87": 85,
+                            "sector 88": 86,
+                            "sector 89": 87,
+                            "sector 9": 88,
+                            "sector 90": 89,
+                            "sector 91": 90,
+                            "sector 92": 91,
+                            "sector 93": 92,
+                            "sector 94": 93,
+                            "sector 95": 94,
+                            "sector 96": 95
+                        }
+                    },
+                    "columns": [
+                        "sector"
+                    ]
+                }
+            ],
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "sector": [
+                        "categorical_to_int"
+                    ],
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "categorical": [
+                {
+                    "convert_method": "categorical_to_int",
+                    "convert_params": {
+                        "sector": {
+                            "sector 1": 0,
+                            "sector 10": 1,
+                            "sector 11": 2,
+                            "sector 12": 3,
+                            "sector 13": 4,
+                            "sector 14": 5,
+                            "sector 15": 6,
+                            "sector 16": 7,
+                            "sector 17": 8,
+                            "sector 18": 9,
+                            "sector 19": 10,
+                            "sector 2": 11,
+                            "sector 20": 12,
+                            "sector 21": 13,
+                            "sector 22": 14,
+                            "sector 23": 15,
+                            "sector 24": 16,
+                            "sector 25": 17,
+                            "sector 26": 18,
+                            "sector 27": 19,
+                            "sector 28": 20,
+                            "sector 29": 21,
+                            "sector 3": 22,
+                            "sector 30": 23,
+                            "sector 31": 24,
+                            "sector 32": 25,
+                            "sector 33": 26,
+                            "sector 34": 27,
+                            "sector 35": 28,
+                            "sector 36": 29,
+                            "sector 37": 30,
+                            "sector 38": 31,
+                            "sector 39": 32,
+                            "sector 4": 33,
+                            "sector 40": 34,
+                            "sector 41": 35,
+                            "sector 42": 36,
+                            "sector 43": 37,
+                            "sector 44": 38,
+                            "sector 45": 39,
+                            "sector 46": 40,
+                            "sector 47": 41,
+                            "sector 48": 42,
+                            "sector 49": 43,
+                            "sector 5": 44,
+                            "sector 50": 45,
+                            "sector 51": 46,
+                            "sector 52": 47,
+                            "sector 53": 48,
+                            "sector 54": 49,
+                            "sector 55": 50,
+                            "sector 56": 51,
+                            "sector 57": 52,
+                            "sector 58": 53,
+                            "sector 59": 54,
+                            "sector 6": 55,
+                            "sector 60": 56,
+                            "sector 61": 57,
+                            "sector 62": 58,
+                            "sector 63": 59,
+                            "sector 64": 60,
+                            "sector 65": 61,
+                            "sector 66": 62,
+                            "sector 67": 63,
+                            "sector 68": 64,
+                            "sector 69": 65,
+                            "sector 7": 66,
+                            "sector 70": 67,
+                            "sector 71": 68,
+                            "sector 72": 69,
+                            "sector 73": 70,
+                            "sector 74": 71,
+                            "sector 75": 72,
+                            "sector 76": 73,
+                            "sector 77": 74,
+                            "sector 78": 75,
+                            "sector 79": 76,
+                            "sector 8": 77,
+                            "sector 80": 78,
+                            "sector 81": 79,
+                            "sector 82": 80,
+                            "sector 83": 81,
+                            "sector 84": 82,
+                            "sector 85": 83,
+                            "sector 86": 84,
+                            "sector 87": 85,
+                            "sector 88": 86,
+                            "sector 89": 87,
+                            "sector 9": 88,
+                            "sector 90": 89,
+                            "sector 91": 90,
+                            "sector 92": 91,
+                            "sector 93": 92,
+                            "sector 94": 93,
+                            "sector 95": 94,
+                            "sector 96": 95
+                        }
+                    },
+                    "columns": [
+                        "sector"
+                    ]
+                }
+            ],
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "sector": [
+                        "categorical_to_int"
+                    ],
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude"
+                ],
+                "ml_task": "regression"
+            }
+        },
+        {
+            "remove_columns": [
+                "\u79df\u8d2d",
+                "office_building_industrial_building_industrial_building",
+                "transportation_facilities_service_light_rail_station",
+                "number_of_shopping_malls_with_street_facing_shops",
+                "number_of_key_focus_malls",
+                "shopping_malls_with_street_facing_shops_dense",
+                "key_focus_malls_dense",
+                "transportation_facilities_service_light_rail_station_dense",
+                "office_building_industrial_building_industrial_building_dense"
+            ],
+            "categorical": [
+                {
+                    "convert_method": "categorical_to_int",
+                    "convert_params": {
+                        "sector": {
+                            "sector 1": 0,
+                            "sector 10": 1,
+                            "sector 11": 2,
+                            "sector 12": 3,
+                            "sector 13": 4,
+                            "sector 14": 5,
+                            "sector 15": 6,
+                            "sector 16": 7,
+                            "sector 17": 8,
+                            "sector 18": 9,
+                            "sector 19": 10,
+                            "sector 2": 11,
+                            "sector 20": 12,
+                            "sector 21": 13,
+                            "sector 22": 14,
+                            "sector 23": 15,
+                            "sector 24": 16,
+                            "sector 25": 17,
+                            "sector 26": 18,
+                            "sector 27": 19,
+                            "sector 28": 20,
+                            "sector 29": 21,
+                            "sector 3": 22,
+                            "sector 30": 23,
+                            "sector 31": 24,
+                            "sector 32": 25,
+                            "sector 33": 26,
+                            "sector 34": 27,
+                            "sector 35": 28,
+                            "sector 36": 29,
+                            "sector 37": 30,
+                            "sector 38": 31,
+                            "sector 39": 32,
+                            "sector 4": 33,
+                            "sector 40": 34,
+                            "sector 41": 35,
+                            "sector 42": 36,
+                            "sector 43": 37,
+                            "sector 44": 38,
+                            "sector 45": 39,
+                            "sector 46": 40,
+                            "sector 47": 41,
+                            "sector 48": 42,
+                            "sector 49": 43,
+                            "sector 5": 44,
+                            "sector 50": 45,
+                            "sector 51": 46,
+                            "sector 52": 47,
+                            "sector 53": 48,
+                            "sector 54": 49,
+                            "sector 55": 50,
+                            "sector 56": 51,
+                            "sector 57": 52,
+                            "sector 58": 53,
+                            "sector 59": 54,
+                            "sector 6": 55,
+                            "sector 60": 56,
+                            "sector 61": 57,
+                            "sector 62": 58,
+                            "sector 63": 59,
+                            "sector 64": 60,
+                            "sector 65": 61,
+                            "sector 66": 62,
+                            "sector 67": 63,
+                            "sector 68": 64,
+                            "sector 69": 65,
+                            "sector 7": 66,
+                            "sector 70": 67,
+                            "sector 71": 68,
+                            "sector 72": 69,
+                            "sector 73": 70,
+                            "sector 74": 71,
+                            "sector 75": 72,
+                            "sector 76": 73,
+                            "sector 77": 74,
+                            "sector 78": 75,
+                            "sector 79": 76,
+                            "sector 8": 77,
+                            "sector 80": 78,
+                            "sector 81": 79,
+                            "sector 82": 80,
+                            "sector 83": 81,
+                            "sector 84": 82,
+                            "sector 85": 83,
+                            "sector 86": 84,
+                            "sector 87": 85,
+                            "sector 88": 86,
+                            "sector 89": 87,
+                            "sector 9": 88,
+                            "sector 90": 89,
+                            "sector 91": 90,
+                            "sector 92": 91,
+                            "sector 93": 92,
+                            "sector 94": 93,
+                            "sector 95": 94,
+                            "sector 96": 95
+                        }
+                    },
+                    "columns": [
+                        "sector"
+                    ]
+                }
+            ],
+            "ml_task": "regression",
+            "params": {
+                "columns_preprocessing": {
+                    "sector": [
+                        "categorical_to_int"
+                    ],
+                    "\u79df\u8d2d": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station": [
+                        "remove_column"
+                    ],
+                    "number_of_shopping_malls_with_street_facing_shops": [
+                        "remove_column"
+                    ],
+                    "number_of_key_focus_malls": [
+                        "remove_column"
+                    ],
+                    "shopping_malls_with_street_facing_shops_dense": [
+                        "remove_column"
+                    ],
+                    "key_focus_malls_dense": [
+                        "remove_column"
+                    ],
+                    "transportation_facilities_service_light_rail_station_dense": [
+                        "remove_column"
+                    ],
+                    "office_building_industrial_building_industrial_building_dense": [
+                        "remove_column"
+                    ]
+                },
+                "target_preprocessing": [
+                    "na_exclude"
+                ],
+                "ml_task": "regression"
+            }
+        }
+    ],
+    "learners": [
+        {
+            "library_version": "1.7.2",
+            "algorithm_name": "Decision Tree",
+            "algorithm_short_name": "Decision Tree",
+            "uid": "921079e1-6c80-45b9-b72a-5405e40ab575",
+            "params": {
+                "model_type": "Decision Tree",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1237,
+                "criterion": "squared_error",
+                "max_depth": 4,
+                "explain_level": 0
+            },
+            "name": "learner_fold_0"
+        },
+        {
+            "library_version": "1.7.2",
+            "algorithm_name": "Decision Tree",
+            "algorithm_short_name": "Decision Tree",
+            "uid": "1273d22d-3d23-4a4d-88e9-d7b05e36c9c1",
+            "params": {
+                "model_type": "Decision Tree",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1237,
+                "criterion": "squared_error",
+                "max_depth": 4,
+                "explain_level": 0
+            },
+            "name": "learner_fold_1"
+        },
+        {
+            "library_version": "1.7.2",
+            "algorithm_name": "Decision Tree",
+            "algorithm_short_name": "Decision Tree",
+            "uid": "b8e79431-7849-43d3-bfbc-c432cb02a8a6",
+            "params": {
+                "model_type": "Decision Tree",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1237,
+                "criterion": "squared_error",
+                "max_depth": 4,
+                "explain_level": 0
+            },
+            "name": "learner_fold_2"
+        },
+        {
+            "library_version": "1.7.2",
+            "algorithm_name": "Decision Tree",
+            "algorithm_short_name": "Decision Tree",
+            "uid": "a39302b0-df8a-4bb3-8729-a72462a28215",
+            "params": {
+                "model_type": "Decision Tree",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1237,
+                "criterion": "squared_error",
+                "max_depth": 4,
+                "explain_level": 0
+            },
+            "name": "learner_fold_3"
+        },
+        {
+            "library_version": "1.7.2",
+            "algorithm_name": "Decision Tree",
+            "algorithm_short_name": "Decision Tree",
+            "uid": "d71bacf5-d9a5-4c01-a38e-14cd3c9c6650",
+            "params": {
+                "model_type": "Decision Tree",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1237,
+                "criterion": "squared_error",
+                "max_depth": 4,
+                "explain_level": 0
+            },
+            "name": "learner_fold_4"
+        },
+        {
+            "library_version": "1.7.2",
+            "algorithm_name": "Decision Tree",
+            "algorithm_short_name": "Decision Tree",
+            "uid": "18ccbbd2-b466-4464-b5ce-00e90ef67408",
+            "params": {
+                "model_type": "Decision Tree",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1237,
+                "criterion": "squared_error",
+                "max_depth": 4,
+                "explain_level": 0
+            },
+            "name": "learner_fold_5"
+        },
+        {
+            "library_version": "1.7.2",
+            "algorithm_name": "Decision Tree",
+            "algorithm_short_name": "Decision Tree",
+            "uid": "d21ff2ba-8fc0-40e4-bb1c-685b82bf57a7",
+            "params": {
+                "model_type": "Decision Tree",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1237,
+                "criterion": "squared_error",
+                "max_depth": 4,
+                "explain_level": 0
+            },
+            "name": "learner_fold_6"
+        },
+        {
+            "library_version": "1.7.2",
+            "algorithm_name": "Decision Tree",
+            "algorithm_short_name": "Decision Tree",
+            "uid": "b9b5ca0d-7e39-4d80-9068-b8e3969f37ef",
+            "params": {
+                "model_type": "Decision Tree",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1237,
+                "criterion": "squared_error",
+                "max_depth": 4,
+                "explain_level": 0
+            },
+            "name": "learner_fold_7"
+        },
+        {
+            "library_version": "1.7.2",
+            "algorithm_name": "Decision Tree",
+            "algorithm_short_name": "Decision Tree",
+            "uid": "07821fbe-850a-465b-a5f7-62c46acbbedf",
+            "params": {
+                "model_type": "Decision Tree",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1237,
+                "criterion": "squared_error",
+                "max_depth": 4,
+                "explain_level": 0
+            },
+            "name": "learner_fold_8"
+        },
+        {
+            "library_version": "1.7.2",
+            "algorithm_name": "Decision Tree",
+            "algorithm_short_name": "Decision Tree",
+            "uid": "ae9ba7ae-181f-414a-ab97-e949ec26bc79",
+            "params": {
+                "model_type": "Decision Tree",
+                "ml_task": "regression",
+                "n_jobs": -1,
+                "seed": 1237,
+                "criterion": "squared_error",
+                "max_depth": 4,
+                "explain_level": 0
+            },
+            "name": "learner_fold_9"
+        }
+    ],
+    "params": {
+        "additional": {
+            "trees_in_step": 1,
+            "train_cant_improve_limit": 0,
+            "max_steps": 1,
+            "max_rows_limit": null,
+            "max_cols_limit": null
+        },
+        "preprocessing": {
+            "columns_preprocessing": {
+                "sector": [
+                    "categorical_to_int"
+                ],
+                "\u79df\u8d2d": [
+                    "remove_column"
+                ],
+                "office_building_industrial_building_industrial_building": [
+                    "remove_column"
+                ],
+                "transportation_facilities_service_light_rail_station": [
+                    "remove_column"
+                ],
+                "number_of_shopping_malls_with_street_facing_shops": [
+                    "remove_column"
+                ],
+                "number_of_key_focus_malls": [
+                    "remove_column"
+                ],
+                "shopping_malls_with_street_facing_shops_dense": [
+                    "remove_column"
+                ],
+                "key_focus_malls_dense": [
+                    "remove_column"
+                ],
+                "transportation_facilities_service_light_rail_station_dense": [
+                    "remove_column"
+                ],
+                "office_building_industrial_building_industrial_building_dense": [
+                    "remove_column"
+                ]
+            },
+            "target_preprocessing": [
+                "na_exclude"
+            ],
+            "ml_task": "regression"
+        },
+        "validation_strategy": {
+            "validation_type": "kfold",
+            "shuffle": true,
+            "X_path": "AutoML_results\\X.data",
+            "y_path": "AutoML_results\\y.data",
+            "results_path": "AutoML_results",
+            "k_folds": 10
+        },
+        "learner": {
+            "model_type": "Decision Tree",
+            "ml_task": "regression",
+            "n_jobs": -1,
+            "seed": 1237,
+            "criterion": "squared_error",
+            "max_depth": 4,
+            "explain_level": 0
+        },
+        "automl_random_state": 1234,
+        "ml_task": "regression",
+        "explain_level": 0,
+        "name": "3_DecisionTree",
+        "status": "initialized",
+        "final_loss": null,
+        "train_time": null,
+        "data_type": "original",
+        "max_time_for_learner": 60
+    },
+    "saved": [
+        "3_DecisionTree\\learner_fold_0.decision_tree",
+        "3_DecisionTree\\learner_fold_1.decision_tree",
+        "3_DecisionTree\\learner_fold_2.decision_tree",
+        "3_DecisionTree\\learner_fold_3.decision_tree",
+        "3_DecisionTree\\learner_fold_4.decision_tree",
+        "3_DecisionTree\\learner_fold_5.decision_tree",
+        "3_DecisionTree\\learner_fold_6.decision_tree",
+        "3_DecisionTree\\learner_fold_7.decision_tree",
+        "3_DecisionTree\\learner_fold_8.decision_tree",
+        "3_DecisionTree\\learner_fold_9.decision_tree"
+    ],
+    "predictions_fname": "3_DecisionTree\\predictions_out_of_folds.csv",
+    "metric_name": "rmse",
+    "final_loss": "16414.884527192335",
+    "train_time": 3.8461692333221436,
+    "is_stacked": false,
+    "joblib_version": "1.5.2"
+}

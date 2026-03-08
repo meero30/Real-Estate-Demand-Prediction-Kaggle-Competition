@@ -1,0 +1,688 @@
+{
+    "columns": [
+        "sector",
+        "num_land_transactions",
+        "construction_area",
+        "planned_building_area",
+        "transaction_amount",
+        "num_land_transactions_nearby_sectors",
+        "construction_area_nearby_sectors",
+        "planned_building_area_nearby_sectors",
+        "transaction_amount_nearby_sectors",
+        "num_new_house_transactions",
+        "area_new_house_transactions",
+        "price_new_house_transactions",
+        "area_per_unit_new_house_transactions",
+        "total_price_per_unit_new_house_transactions",
+        "num_new_house_available_for_sale",
+        "area_new_house_available_for_sale",
+        "period_new_house_sell_through",
+        "num_new_house_transactions_nearby_sectors",
+        "area_new_house_transactions_nearby_sectors",
+        "price_new_house_transactions_nearby_sectors",
+        "amount_new_house_transactions_nearby_sectors",
+        "area_per_unit_new_house_transactions_nearby_sectors",
+        "total_price_per_unit_new_house_transactions_nearby_sectors",
+        "num_new_house_available_for_sale_nearby_sectors",
+        "area_new_house_available_for_sale_nearby_sectors",
+        "period_new_house_sell_through_nearby_sectors",
+        "area_pre_owned_house_transactions",
+        "amount_pre_owned_house_transactions",
+        "num_pre_owned_house_transactions",
+        "price_pre_owned_house_transactions",
+        "num_pre_owned_house_transactions_nearby_sectors",
+        "area_pre_owned_house_transactions_nearby_sectors",
+        "amount_pre_owned_house_transactions_nearby_sectors",
+        "price_pre_owned_house_transactions_nearby_sectors",
+        "\u4e70\u623f",
+        "\u4e8c\u624b\u623f\u5e02\u573a",
+        "\u516c\u79ef\u91d1",
+        "\u5229\u7387\u4e0a\u8c03",
+        "\u53bb\u5e93\u5b58",
+        "\u53d6\u6d88\u9650\u8d2d",
+        "\u5951\u7a0e",
+        "\u5b66\u533a\u623f",
+        "\u5b89\u7f6e",
+        "\u623f\u4ea7\u7a0e",
+        "\u623f\u4ef7",
+        "\u623f\u4ef7\u4e0a\u6da8",
+        "\u623f\u4ef7\u4e0b\u8dcc",
+        "\u623f\u4ef7\u8c03\u63a7",
+        "\u623f\u4ef7\u8d70\u52bf",
+        "\u623f\u5730\u4ea7\u5f00\u53d1",
+        "\u623f\u5730\u4ea7\u7a0e",
+        "\u623f\u5c4b\u88c5\u4fee",
+        "\u623f\u8d37",
+        "\u68da\u6237\u533a",
+        "\u68da\u6237\u533a\u6539\u9020",
+        "\u79df\u8d2d",
+        "\u7a0e\u8d39",
+        "\u843d\u6237",
+        "\u878d\u8d44",
+        "\u8d2d\u623f",
+        "\u8d37\u6b3e\u5229\u7387",
+        "\u9650\u552e",
+        "\u9650\u8d2d",
+        "\u9996\u4ed8",
+        "sector_coverage",
+        "population_scale",
+        "residential_area",
+        "office_building",
+        "commercial_area",
+        "resident_population",
+        "office_population",
+        "number_of_shops",
+        "catering",
+        "retail",
+        "hotel",
+        "transportation_station",
+        "education",
+        "leisure_and_entertainment",
+        "bus_station_cnt",
+        "subway_station_cnt",
+        "rentable_shops",
+        "surrounding_housing_average_price",
+        "surrounding_shop_average_rent",
+        "leisure_entertainment_entertainment_venue_game_arcade",
+        "leisure_entertainment_entertainment_venue_party_house",
+        "leisure_entertainment_cultural_venue_cultural_palace",
+        "office_building_industrial_building_industrial_building",
+        "education_training_school_education_middle_school",
+        "education_training_school_education_primary_school",
+        "education_training_school_education_kindergarten",
+        "education_training_school_education_research_institution",
+        "medical_health",
+        "medical_health_specialty_hospital",
+        "medical_health_tcm_hospital",
+        "medical_health_physical_examination_institution",
+        "medical_health_veterinary_station",
+        "medical_health_pharmaceutical_healthcare",
+        "medical_health_rehabilitation_institution",
+        "medical_health_first_aid_center",
+        "medical_health_blood_donation_station",
+        "medical_health_disease_prevention_institution",
+        "medical_health_general_hospital",
+        "medical_health_clinic",
+        "transportation_facilities_service_bus_station",
+        "transportation_facilities_service_subway_station",
+        "transportation_facilities_service_airport_related",
+        "transportation_facilities_service_port_terminal",
+        "transportation_facilities_service_train_station",
+        "transportation_facilities_service_light_rail_station",
+        "transportation_facilities_service_long_distance_bus_station",
+        "number_of_leisure_and_entertainment_stores",
+        "number_of_other_stores",
+        "number_of_other_anchor_stores",
+        "number_of_home_appliance_stores",
+        "number_of_skincare_cosmetics_stores",
+        "number_of_fashion_stores",
+        "number_of_service_stores",
+        "number_of_jewelry_stores",
+        "number_of_lifestyle_leisure_stores",
+        "number_of_supermarket_convenience_stores",
+        "number_of_catering_food_stores",
+        "number_of_residential_commercial",
+        "number_of_office_building_commercial",
+        "number_of_commercial_buildings",
+        "number_of_hypermarkets",
+        "number_of_department_stores",
+        "number_of_shopping_centers",
+        "number_of_hotel_commercial",
+        "number_of_third_tier_shopping_malls_in_business_district",
+        "number_of_second_tier_shopping_malls_in_business_district",
+        "number_of_city_winner_malls",
+        "number_of_shopping_malls_with_street_facing_shops",
+        "number_of_unranked_malls",
+        "number_of_community_malls",
+        "number_of_community_winner_malls",
+        "number_of_key_focus_malls",
+        "population_scale_dense",
+        "residential_area_dense",
+        "office_building_dense",
+        "commercial_area_dense",
+        "resident_population_dense",
+        "office_population_dense",
+        "number_of_shops_dense",
+        "catering_dense",
+        "retail_dense",
+        "hotel_dense",
+        "transportation_station_dense",
+        "education_dense",
+        "leisure_and_entertainment_dense",
+        "bus_station_cnt_dense",
+        "subway_station_cnt_dense",
+        "rentable_shops_dense",
+        "leisure_entertainment_stores_dense",
+        "other_stores_dense",
+        "other_anchor_stores_dense",
+        "home_appliance_stores_dense",
+        "skincare_cosmetics_stores_dense",
+        "fashion_stores_dense",
+        "service_stores_dense",
+        "jewelry_stores_dense",
+        "lifestyle_leisure_stores_dense",
+        "supermarket_convenience_stores_dense",
+        "catering_food_stores_dense",
+        "residential_commercial_dense",
+        "office_building_commercial_dense",
+        "commercial_buildings_dense",
+        "hypermarkets_dense",
+        "department_stores_dense",
+        "shopping_centers_dense",
+        "hotel_commercial_dense",
+        "third_tier_shopping_malls_in_business_district_dense",
+        "second_tier_shopping_malls_in_business_district_dense",
+        "city_winner_malls_dense",
+        "shopping_malls_with_street_facing_shops_dense",
+        "unranked_malls_dense",
+        "community_malls_dense",
+        "community_winner_malls_dense",
+        "key_focus_malls_dense",
+        "transportation_facilities_service_bus_station_dense",
+        "transportation_facilities_service_subway_station_dense",
+        "transportation_facilities_service_airport_related_dense",
+        "transportation_facilities_service_port_terminal_dense",
+        "transportation_facilities_service_train_station_dense",
+        "transportation_facilities_service_light_rail_station_dense",
+        "transportation_facilities_service_long_distance_bus_station_dense",
+        "leisure_entertainment_entertainment_venue_game_arcade_dense",
+        "leisure_entertainment_entertainment_venue_party_house_dense",
+        "leisure_entertainment_cultural_venue_cultural_palace_dense",
+        "office_building_industrial_building_industrial_building_dense",
+        "medical_health_dense",
+        "medical_health_specialty_hospital_dense",
+        "medical_health_tcm_hospital_dense",
+        "medical_health_physical_examination_institution_dense",
+        "medical_health_veterinary_station_dense",
+        "medical_health_pharmaceutical_healthcare_dense",
+        "medical_health_rehabilitation_institution_dense",
+        "medical_health_first_aid_center_dense",
+        "medical_health_blood_donation_station_dense",
+        "medical_health_disease_prevention_institution_dense",
+        "medical_health_general_hospital_dense",
+        "medical_health_clinic_dense",
+        "education_training_school_education_middle_school_dense",
+        "education_training_school_education_primary_school_dense",
+        "education_training_school_education_kindergarten_dense",
+        "education_training_school_education_research_institution_dense",
+        "year",
+        "months"
+    ],
+    "rows": 5145,
+    "cols": 207,
+    "target_is_numeric": true,
+    "columns_info": {
+        "sector": [
+            "categorical",
+            "many_categories"
+        ],
+        "num_land_transactions": [],
+        "construction_area": [
+            "scale"
+        ],
+        "planned_building_area": [
+            "scale"
+        ],
+        "transaction_amount": [
+            "scale"
+        ],
+        "num_land_transactions_nearby_sectors": [],
+        "construction_area_nearby_sectors": [
+            "scale"
+        ],
+        "planned_building_area_nearby_sectors": [
+            "scale"
+        ],
+        "transaction_amount_nearby_sectors": [
+            "scale"
+        ],
+        "num_new_house_transactions": [
+            "scale"
+        ],
+        "area_new_house_transactions": [
+            "scale"
+        ],
+        "price_new_house_transactions": [
+            "scale"
+        ],
+        "area_per_unit_new_house_transactions": [
+            "scale"
+        ],
+        "total_price_per_unit_new_house_transactions": [
+            "scale"
+        ],
+        "num_new_house_available_for_sale": [
+            "scale"
+        ],
+        "area_new_house_available_for_sale": [
+            "scale"
+        ],
+        "period_new_house_sell_through": [
+            "scale"
+        ],
+        "num_new_house_transactions_nearby_sectors": [
+            "scale"
+        ],
+        "area_new_house_transactions_nearby_sectors": [
+            "scale"
+        ],
+        "price_new_house_transactions_nearby_sectors": [
+            "scale"
+        ],
+        "amount_new_house_transactions_nearby_sectors": [
+            "scale"
+        ],
+        "area_per_unit_new_house_transactions_nearby_sectors": [
+            "scale"
+        ],
+        "total_price_per_unit_new_house_transactions_nearby_sectors": [
+            "scale"
+        ],
+        "num_new_house_available_for_sale_nearby_sectors": [
+            "scale"
+        ],
+        "area_new_house_available_for_sale_nearby_sectors": [
+            "scale"
+        ],
+        "period_new_house_sell_through_nearby_sectors": [
+            "scale"
+        ],
+        "area_pre_owned_house_transactions": [
+            "scale"
+        ],
+        "amount_pre_owned_house_transactions": [
+            "scale"
+        ],
+        "num_pre_owned_house_transactions": [
+            "scale"
+        ],
+        "price_pre_owned_house_transactions": [
+            "scale"
+        ],
+        "num_pre_owned_house_transactions_nearby_sectors": [
+            "scale"
+        ],
+        "area_pre_owned_house_transactions_nearby_sectors": [
+            "scale"
+        ],
+        "amount_pre_owned_house_transactions_nearby_sectors": [
+            "scale"
+        ],
+        "price_pre_owned_house_transactions_nearby_sectors": [
+            "scale"
+        ],
+        "\u4e70\u623f": [
+            "scale"
+        ],
+        "\u4e8c\u624b\u623f\u5e02\u573a": [
+            "scale"
+        ],
+        "\u516c\u79ef\u91d1": [
+            "scale"
+        ],
+        "\u5229\u7387\u4e0a\u8c03": [
+            "scale"
+        ],
+        "\u53bb\u5e93\u5b58": [
+            "scale"
+        ],
+        "\u53d6\u6d88\u9650\u8d2d": [
+            "scale"
+        ],
+        "\u5951\u7a0e": [
+            "scale"
+        ],
+        "\u5b66\u533a\u623f": [
+            "scale"
+        ],
+        "\u5b89\u7f6e": [
+            "scale"
+        ],
+        "\u623f\u4ea7\u7a0e": [
+            "scale"
+        ],
+        "\u623f\u4ef7": [
+            "scale"
+        ],
+        "\u623f\u4ef7\u4e0a\u6da8": [
+            "scale"
+        ],
+        "\u623f\u4ef7\u4e0b\u8dcc": [
+            "scale"
+        ],
+        "\u623f\u4ef7\u8c03\u63a7": [
+            "scale"
+        ],
+        "\u623f\u4ef7\u8d70\u52bf": [
+            "scale"
+        ],
+        "\u623f\u5730\u4ea7\u5f00\u53d1": [
+            "scale"
+        ],
+        "\u623f\u5730\u4ea7\u7a0e": [
+            "scale"
+        ],
+        "\u623f\u5c4b\u88c5\u4fee": [
+            "scale"
+        ],
+        "\u623f\u8d37": [
+            "scale"
+        ],
+        "\u68da\u6237\u533a": [
+            "scale"
+        ],
+        "\u68da\u6237\u533a\u6539\u9020": [
+            "scale"
+        ],
+        "\u79df\u8d2d": [
+            "constant_column"
+        ],
+        "\u7a0e\u8d39": [
+            "scale"
+        ],
+        "\u843d\u6237": [
+            "scale"
+        ],
+        "\u878d\u8d44": [
+            "scale"
+        ],
+        "\u8d2d\u623f": [
+            "scale"
+        ],
+        "\u8d37\u6b3e\u5229\u7387": [
+            "scale"
+        ],
+        "\u9650\u552e": [
+            "scale"
+        ],
+        "\u9650\u8d2d": [
+            "scale"
+        ],
+        "\u9996\u4ed8": [
+            "scale"
+        ],
+        "sector_coverage": [
+            "scale"
+        ],
+        "population_scale": [
+            "scale"
+        ],
+        "residential_area": [
+            "scale"
+        ],
+        "office_building": [
+            "scale"
+        ],
+        "commercial_area": [
+            "scale"
+        ],
+        "resident_population": [
+            "scale"
+        ],
+        "office_population": [
+            "scale"
+        ],
+        "number_of_shops": [
+            "scale"
+        ],
+        "catering": [
+            "scale"
+        ],
+        "retail": [
+            "scale"
+        ],
+        "hotel": [
+            "scale"
+        ],
+        "transportation_station": [
+            "scale"
+        ],
+        "education": [
+            "scale"
+        ],
+        "leisure_and_entertainment": [
+            "scale"
+        ],
+        "bus_station_cnt": [
+            "scale"
+        ],
+        "subway_station_cnt": [
+            "scale"
+        ],
+        "rentable_shops": [
+            "scale"
+        ],
+        "surrounding_housing_average_price": [
+            "scale"
+        ],
+        "surrounding_shop_average_rent": [
+            "scale"
+        ],
+        "leisure_entertainment_entertainment_venue_game_arcade": [
+            "scale"
+        ],
+        "leisure_entertainment_entertainment_venue_party_house": [
+            "scale"
+        ],
+        "leisure_entertainment_cultural_venue_cultural_palace": [
+            "scale"
+        ],
+        "office_building_industrial_building_industrial_building": [
+            "constant_column"
+        ],
+        "education_training_school_education_middle_school": [
+            "scale"
+        ],
+        "education_training_school_education_primary_school": [
+            "scale"
+        ],
+        "education_training_school_education_kindergarten": [
+            "scale"
+        ],
+        "education_training_school_education_research_institution": [
+            "scale"
+        ],
+        "medical_health": [
+            "scale"
+        ],
+        "medical_health_specialty_hospital": [
+            "scale"
+        ],
+        "medical_health_tcm_hospital": [
+            "scale"
+        ],
+        "medical_health_physical_examination_institution": [
+            "scale"
+        ],
+        "medical_health_veterinary_station": [
+            "scale"
+        ],
+        "medical_health_pharmaceutical_healthcare": [
+            "scale"
+        ],
+        "medical_health_rehabilitation_institution": [
+            "scale"
+        ],
+        "medical_health_first_aid_center": [
+            "scale"
+        ],
+        "medical_health_blood_donation_station": [
+            "scale"
+        ],
+        "medical_health_disease_prevention_institution": [
+            "scale"
+        ],
+        "medical_health_general_hospital": [
+            "scale"
+        ],
+        "medical_health_clinic": [
+            "scale"
+        ],
+        "transportation_facilities_service_bus_station": [
+            "scale"
+        ],
+        "transportation_facilities_service_subway_station": [
+            "scale"
+        ],
+        "transportation_facilities_service_airport_related": [],
+        "transportation_facilities_service_port_terminal": [
+            "scale"
+        ],
+        "transportation_facilities_service_train_station": [
+            "scale"
+        ],
+        "transportation_facilities_service_light_rail_station": [
+            "constant_column"
+        ],
+        "transportation_facilities_service_long_distance_bus_station": [
+            "scale"
+        ],
+        "number_of_leisure_and_entertainment_stores": [
+            "scale"
+        ],
+        "number_of_other_stores": [
+            "scale"
+        ],
+        "number_of_other_anchor_stores": [
+            "scale"
+        ],
+        "number_of_home_appliance_stores": [
+            "scale"
+        ],
+        "number_of_skincare_cosmetics_stores": [
+            "scale"
+        ],
+        "number_of_fashion_stores": [
+            "scale"
+        ],
+        "number_of_service_stores": [
+            "scale"
+        ],
+        "number_of_jewelry_stores": [
+            "scale"
+        ],
+        "number_of_lifestyle_leisure_stores": [],
+        "number_of_supermarket_convenience_stores": [
+            "scale"
+        ],
+        "number_of_catering_food_stores": [
+            "scale"
+        ],
+        "number_of_residential_commercial": [],
+        "number_of_office_building_commercial": [],
+        "number_of_commercial_buildings": [
+            "scale"
+        ],
+        "number_of_hypermarkets": [],
+        "number_of_department_stores": [],
+        "number_of_shopping_centers": [
+            "scale"
+        ],
+        "number_of_hotel_commercial": [],
+        "number_of_third_tier_shopping_malls_in_business_district": [],
+        "number_of_second_tier_shopping_malls_in_business_district": [],
+        "number_of_city_winner_malls": [],
+        "number_of_shopping_malls_with_street_facing_shops": [
+            "constant_column"
+        ],
+        "number_of_unranked_malls": [
+            "scale"
+        ],
+        "number_of_community_malls": [],
+        "number_of_community_winner_malls": [],
+        "number_of_key_focus_malls": [
+            "constant_column"
+        ],
+        "population_scale_dense": [
+            "scale"
+        ],
+        "residential_area_dense": [],
+        "office_building_dense": [],
+        "commercial_area_dense": [],
+        "resident_population_dense": [],
+        "office_population_dense": [],
+        "number_of_shops_dense": [],
+        "catering_dense": [],
+        "retail_dense": [],
+        "hotel_dense": [],
+        "transportation_station_dense": [],
+        "education_dense": [],
+        "leisure_and_entertainment_dense": [],
+        "bus_station_cnt_dense": [],
+        "subway_station_cnt_dense": [],
+        "rentable_shops_dense": [],
+        "leisure_entertainment_stores_dense": [],
+        "other_stores_dense": [],
+        "other_anchor_stores_dense": [],
+        "home_appliance_stores_dense": [],
+        "skincare_cosmetics_stores_dense": [],
+        "fashion_stores_dense": [],
+        "service_stores_dense": [],
+        "jewelry_stores_dense": [],
+        "lifestyle_leisure_stores_dense": [],
+        "supermarket_convenience_stores_dense": [],
+        "catering_food_stores_dense": [],
+        "residential_commercial_dense": [],
+        "office_building_commercial_dense": [],
+        "commercial_buildings_dense": [],
+        "hypermarkets_dense": [],
+        "department_stores_dense": [],
+        "shopping_centers_dense": [],
+        "hotel_commercial_dense": [],
+        "third_tier_shopping_malls_in_business_district_dense": [],
+        "second_tier_shopping_malls_in_business_district_dense": [],
+        "city_winner_malls_dense": [],
+        "shopping_malls_with_street_facing_shops_dense": [
+            "constant_column"
+        ],
+        "unranked_malls_dense": [],
+        "community_malls_dense": [],
+        "community_winner_malls_dense": [],
+        "key_focus_malls_dense": [
+            "constant_column"
+        ],
+        "transportation_facilities_service_bus_station_dense": [],
+        "transportation_facilities_service_subway_station_dense": [],
+        "transportation_facilities_service_airport_related_dense": [],
+        "transportation_facilities_service_port_terminal_dense": [],
+        "transportation_facilities_service_train_station_dense": [],
+        "transportation_facilities_service_light_rail_station_dense": [
+            "constant_column"
+        ],
+        "transportation_facilities_service_long_distance_bus_station_dense": [],
+        "leisure_entertainment_entertainment_venue_game_arcade_dense": [],
+        "leisure_entertainment_entertainment_venue_party_house_dense": [],
+        "leisure_entertainment_cultural_venue_cultural_palace_dense": [],
+        "office_building_industrial_building_industrial_building_dense": [
+            "constant_column"
+        ],
+        "medical_health_dense": [],
+        "medical_health_specialty_hospital_dense": [],
+        "medical_health_tcm_hospital_dense": [],
+        "medical_health_physical_examination_institution_dense": [],
+        "medical_health_veterinary_station_dense": [],
+        "medical_health_pharmaceutical_healthcare_dense": [],
+        "medical_health_rehabilitation_institution_dense": [],
+        "medical_health_first_aid_center_dense": [],
+        "medical_health_blood_donation_station_dense": [],
+        "medical_health_disease_prevention_institution_dense": [],
+        "medical_health_general_hospital_dense": [],
+        "medical_health_clinic_dense": [],
+        "education_training_school_education_middle_school_dense": [],
+        "education_training_school_education_primary_school_dense": [],
+        "education_training_school_education_kindergarten_dense": [],
+        "education_training_school_education_research_institution_dense": [],
+        "year": [
+            "scale"
+        ],
+        "months": [
+            "scale"
+        ]
+    },
+    "target_info": [
+        "scale_log"
+    ],
+    "n_features": 207,
+    "is_sample_weighted": false,
+    "is_fairness_applied": false
+}
